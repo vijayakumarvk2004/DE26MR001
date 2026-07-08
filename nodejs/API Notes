@@ -1,0 +1,35 @@
+operations we usually perform during backend call
+ 
+getAll 
+=======
+    http method =  GET 
+    Input = generally input not required
+    Output =  is generally array
+ 
+getById 
+========
+    http method = GET
+    Input = Id should be supplied through url
+    Output = is single object
+Create / Save
+==============
+    http method = POST
+    Input = Object usually in the form of JSON
+    How we can send the Input -> 
+        CASE 1: Incase of fetch data object as the second object, First argument is the service URL
+        CASE 2: Incase of axios first argument is service URL, second argument is the data object.
+        CASE 3: In postman, using body tab and raw radio button.
+    Instead of new data creation, user is no need to send the id.
+Update 
+=======
+    http method = PUT/PATCH
+    diff b/w put and patch 
+    Input : Object usually in the form of JSON
+            Id through url 
+            Modify data as an object
+    Output: Updated object 
+Delete
+======
+    http method = DELETE
+    Input : id through url
+    Output : Deleted Object

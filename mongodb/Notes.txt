@@ -1,0 +1,152 @@
+Databases are classified into 2 types;
+1.SQL 
+2.NO SQL
+ 
+SQL:
+Data stored in database in form of table
+ 
+NO SQL:
+Data stored in database in form of collections,Document Format (JSON / BSON / XML)
+ 
+terminology mapping:
+table===collection
+row===document
+ 
+ 
+what is the document?
+	document is nothing but pure javascript object
+ 
+Note:
+	MongoDB is purely developed by using javascript.
+ex:
+	{
+	   id:101,
+	   empName:"Rockey",
+	   job:"IT",
+	   salary:89899,
+	   mobileNo:9988556677,
+	   emailId:"rockey@gmail.com"
+	}
+working with mongodb:
+we can work mongodb with 2 ways.
+1.local server
+2.mongodb atlas(cloud)
+ 
+working with localserver:
+go to browser and give following url
+https://www.mongodb.com/
+go to products tab
+there we can see 2 major section
+	1.Enterprise Advanced(paid version)
+	2.Community Edition(free version)
+ 
+ 
+usually while working with local server we have 3 softwares
+1.MongoDB local server
+2.MongoDB Shell
+3.MongoDB Compass
+ 
+Note:MongoDB Shell and compass both are available under tools section
+ 
+what is databse:
+Database is nothing but a group of collections.
+ 
+what is collection:
+	collection is nothing butb a group of documents.
+ 
+ 
+command:
+Display all databases: show databases (or) show dbs
+how to select/switch to particular database: use <db_name>
+how to create new database: use <new_db_name> (or)  db.createDatabase('new_db_name');
+ 
+NOTE:In case of new database, we must create at least one collection,
+otherwise database will cancel.
+ 
+to create collection: db.createCollection('rock_db')
+display all collections: show collections;
+ 
+create:
+create single document or insert single document
+ 
+insert one document in to employess collection: db.collection_name.insertOne({})
+ 
+EX:	db.rock_db.insertOne({
+	   empName:"Rockey",
+	   job:"IT",
+	   salary:89899,
+	   mobileNo:9988556677,
+	   emailId:"rockey@gmail.com"
+	})
+insert multiple documents into collection : db.collection_name.insertMany([ {}, {} ])
+ 
+Ex:	db.rock_db.insertMany([
+	{
+	   empName:"Koki",
+	   job:"Design",
+	   salary:8888,
+	   mobileNo:1122334455,
+	   emailId:"koki@gmail.com"
+	},
+	{
+	   empName:"Rody",
+	   job:"Ai",
+	   salary:76899,
+	   mobileNo:7766554433,
+	   emailId:"rody@gmail.com"
+	},
+	{
+	   empName:"Massi",
+	   job:"Data Science",
+	   salary:65457,
+	   mobileNo:9988776655,
+	   emailId:"massi@gmail.com"
+	},
+	{
+	   empName:"Kaarthi",
+	   job:"IT",
+	   salary:89899,
+	   mobileNo:9988556677,
+	   emailId:"kaarthi@gmail.com"
+	},
+	])
+ 
+Retrieve:
+find()
+db.collection_name.find()
+display all documents of employees collection.
+	db.rock_db.find()
+find() takes 2 arguments and both are optional
+1.query or criteria or condition
+2.projection
+ 
+if criteria or condition specified then 
+the document which ever matches to condition
+those only retrieved
+ 
+if we dont specify any condition then all documents will be fetched.
+ 
+display "Massi" details
+	db.rock_db.find({empName:"Massi"})	
+ 
+display all employees who is working job as "IT"
+	db.rock_db.find({job:"IT"})
+ 
+findOne()
+It is same as find() but it fetches first occurrence record.
+ 
+ 
+Delete Document:
+deleteOne({criteria as object})
+deleteMany({criteria as object})
+ 
+delete Rody document
+db.rock_db.deleteOne({empName:"Rody"})
+ 
+how to delete collection
+	db.collection_name.drop()
+	db.employees.drop()
+ 
+how to delete database
+	db.dropDatabase()
+It delete database and its collections

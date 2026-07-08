@@ -1,0 +1,445 @@
+NodeJS 
+========
+NodeJS is a technology which is used to develop server based applications 
+by using javascript.
+
+Basically java script is loaded in client browsers and there it self executed.
+Usually js wont executed out side of browsers. 
+
+But bz of NodeJS, js is executed out side of browsers also.
+
+Suppose if we are developping js files for the purpose of NodeJS, 
+So at that time, we should not write use window, document objects.
+Bz Nojejs Engine not supports window and documents objects.
+
+
+The main idea of Node JS is, to make it execute javascript out side of browser engines.
+To meet this require ments, NodeJS is developed by extracting Chrome V8 Engine from Chrome 
+Browsers.
+
+The main archetecture of NodeJS or core concepts of Nodejs is 
+1)Chrome V8 
+2)libUV 
+
+
+1)Chrome V8 : is used to execute js files out side of browser 
+2)libUV : is used to develop multi processing programming at server side application
+
+
+In current market, Nodejs is one the fastest server based applicaiton.
+
+To working NodeJS , first we should installl NodeJS.
+Its official web site is : nodejs.org 
+Its first version is released in 2009
+Its current latest version is : 16
+
+after installing NodeJS, Following impoortant tools will be installed 
+
+1)node 
+2)npm 
+3)npx 
+
+1)node : By using this tool we can execute js files out side of browser. 
+2)npm : it is a tool which can perform a veriaty of operatons. 
+    like project creation, libraries installations of project, project running, project testing,
+    project building etc. 
+3)npx : by using it we create react js project , we start json-server etc.
+
+Note: 
+    what ever we used or learned while developping java script, every thing can be 
+    used at it is in node js programming except window, and documnt like DOM manipulations
+
+
+Ex: 
+    Operators 
+    1)Arithmetic operators 
+    2)Relational Operators 
+    3)Logical Operators 
+
+And basic programming concepts of js can be used as it in Nodejs programmng.
+    Ex:     if
+            if-else 
+            looping 
+            while, do-while, for loop, for in , for of
+            switch 
+
+            arrays 
+            object 
+            string 
+            function programming 
+
+basically nodejs is developped by considering ES6 standards.
+
+
+
+Note: in case of Nodejs, usually file extension is .js 
+
+REPL Terminal: read–evaluate–print loop
+It is one of the greates feature of V8 Engine.
+which is used to perform basice operations
+
+Major Topics In NodeJS 
+=========================
+1) http programming : by using http programming we can achieve client - server communication 
+2) db communication programming  
+    mysql, mongo db, post grace etc 
+3)file syste programming woring with files 
+    etc     
+
+Nodejs Project/application set up 
+======================================
+1) npm init 
+    it generates a package.json 
+
+Global Objects,
+================
+usually it is called as globals 
+global object might be a variable, or function, a class or object
+
+The things which can be usable with out import in side js files 
+those objects are called as globals.
+
+1)console.log();
+2)setTimeout, clearTimeout 
+3)setInterval, clearInteval
+4)setImmediate, clearImmediate
+5)__dirname , __filename 
+6)require 
+7)module 
+8)export 
+9)process 
+10)url 
+11)url search params 
+12)Buffer 
+13)Event     
+
+
+    5)__dirname : it is a variable which holds current folder  path
+    , __filename : it is a variable, which holds current file path. 
+
+
+process: 
+    is used to get enviroment details or variables 
+    process.env.    
+
+
+module
+=======
+module is a one global object in nodejs .
+it is playing a vital role in node js project 
+to develop the application in the form of modules 
+by improving modularity of applicatin and reusability
+
+variable:
+    __dirname, __filename 
+
+functions: 
+    setTimeout, clearTimeout, setInterval, clearInterval,
+    setImmediate, clearImmediate, 
+    require 
+class: 
+    Buffer
+object: 
+    console 
+    module 
+    process 
+
+
+global object 
+modules 
+
+call backs 
+
+working with mongodb 
+====================
+Note: to work with mongodb, first we should install mongodb library;
+
+npm i mongo  
+
+Note2: to working with mongodb, mongodb server shouldb be in running mode.
+
+Usually it runns on 27017 port .
+
+If we are working with local mongo, 
+then in that case it url to connect server is 
+    let url = 'mongodb://localhost:27017/'
+    let url = 'mongodb://127.0.0.1:27017/'
+
+Note3: to work with mongodb, 
+first we should impoet 'mongodb' lib.   
+
+15-Feb-2022
+============
+http module 
+working with http module 
+======================= 
+by using http modules, we develop client -server 
+communication based back end application.
+
+steps to create server application by using http 
+==================================================
+1)import http module 
+2)create server 
+3)register the server with port 
+4)develop routes 
+
+
+Angular : 4200
+ReactJS : 3000
+NodeJS :  5000
+MongoDB : 27017
+
+port configuration as environment variable 
+===========================================
+working with parameters 
+to work with parameters we should take help url module.
+
+
+by using http developping rest api application is very dificult.
+To over come this problem , solution is provided in the form of express js framework.
+
+So to work with expresjs we must installl express js 
+
+npm i express
+
+nodemon
+==========
+Note: while working with server applications http, 
+for each and every modification, to make it effect the changes to server,
+we should stop the server and restart.
+this is very difficult approach to restart server for every small changes.
+
+To over come this problem automatically restart the server for every modifications
+we are going to take the help of nodemon.
+we should install it at global location ( -g)
+
+npm i -g nodemon
+
+steps to work with express 
+===========================
+1)import express 
+2) cerate app variable for express(); 
+3)call http method for respective paths using app variable 
+4)register app with particular port to make application listen requests 
+
+working with params 
+========================
+
+important properties of req object 
+===================================
+1)params 
+2)query 
+3)body
+baseUrl 
+originalUrl 
+route
+method 
+url 
+headers
+
+Note: 
+By using http get method, body is not generated. 
+to generate body we should send post requests 
+
+
+tomorrow we can develop fullfledged rest api by integrating mongodb, ans as well as front end 
+react js app
+
+Note: express js is developed on top of http only.
+
+17-Feb-2022
+===========
+admin       cts 
+emps        c63_emps 
+
+
+middleware : 
+middle ware in express js is nothing but a callback function, 
+which must takes 3 arguments 
+    1)req 
+    2)res 
+    3) next 
+
+    1)req : it is nothing but req object 
+    2)res : it is nothing but res object
+    3) next: next is used to invoke, next available middleware, 
+        if no middle ware is available , then controller function will be executed 
+
+purpose of  middle ware is to perform pre and post operations of request.
+Working with mongodb from nodejs, expressjs 
+==========================================
+https://www.mongodb.com/languages/express-mongodb-rest-api-tutorial
+
+18-Feb-2022
+===========
+woring with mongoose
+
+19-Feb-2022
+===========
+Working with mongoose 
+
+mongoos is an ORM for mongodb.
+
+What is the ORM, 
+ORM stands Object Relational Mapping 
+
+ORM is a design pattern and as well as frame work for data bases to integrate 
+with middle tier appliction.
+
+By using ORM we have variaty of benfits. 
+
+1)we can provide automatic validations 
+2)we can provide automatic type convertions 
+In that way we can avoid junk data insertions into underlying databases.
+
+
+Working with mongoose 
+=====================
+1)first we should install mongoose  
+npm i mongoose
+2)import mongoose lib/module 
+3)create connection with db 
+4)create scheema 
+5)create Model 
+6)execute dml or curd operations 
+
+scheema is nothing but set of rules over document. 
+
+1)Mongodb 
+2)mongodb with nodejs 
+3)mongoose
+
+21-Feb-2022
+============
+packaging 
+============
+npm packaging is nothing but develop custom libs to to deploy or publish at npmjs.org 
+level and make it available to public world.
+
+Steps te develop packaging 
+=========================== 
+1)create one package folder 
+2)appliy git init if required 
+3)apply npm init , to generate package.json 
+4)create one startup file or main file, 
+    and develop package required business logic.
+
+5)before publish your package, we must test it 
+for this purpose we should execute following command 
+    npm link 
+
+6)create one test folder 
+    and make it avalable your newly created library to folder level.
+    for this purpose we have to execute below command .
+
+    npm link 'package_name'
+
+    Bz of this command newly created package will be moved to global location and 
+    as well as available to this test folder also 
+7)create one test file. 
+    and execute it 
+    If every thing is ok, then we will publish, 
+    If any thng is wrong, then we will go back and fix it.
+
+
+
+
+8)publishing newly created package to npmjs.org 
+    for this purpose, we should have acoount in npmjs.org 
+
+    we can publish newly created package by running below command 
+    got package folder 
+    npm publish
+
+    Note: while publish it will ask for credentials,
+    if it asks then we should provide it.
+
+
+    username: ?
+    password: ?
+    otp:      ?
+
+    22-Feb-22
+    =========
+    upload files in nodejs 
+
+    To upload files in nodejs we various varity of 3rt party libraries/packages 
+    one of the most pupular libraries is multer.
+    Steps to work with multer
+    1)So to work with multer, first we shuld install it.
+    2)import it 
+    3)crete or configure destination path for storing the uploaded files.
+    4)use the variable which we created by using multer as middle ware  
+        while processing request path.
+    5)go to browser or postman and give request        
+
+Note: to work with multer first we should develop one server application.  
+
+
+templates 
+========= 
+Templates are used for server side rendering 
+To work with templages we should install template view engine, that is ejs .
+
+ejs is a pupular js based view engine to develop templates at node js.
+
+To work with this one we should install ejs .
+
+steps to work with ejs 
+==========================
+1)install it 
+    npm i ejs 
+2)create views folder 
+3)create template files and keep in side of views folder.    
+4)register "ejs" engine with app 
+5)render the templates where ever it is required.
+
+Note: templates file extension shuld be .ejs 
+
+ejs stands for embedded js
+
+
+
+routes 
+middlewares 
+controllers
+config 
+utis 
+db 
+uploads 
+views 
+
+other built in modules 
+=========================
+1)fs 
+fs stands file system,
+this module is used for working files, folders, 
+read data from file, write data into file, 
+get file information, create new folder, 
+delete folder, delete file, 
+provide the file permissions.
+
+to work with this module we should import it.
+
+this module provides veriaty of methods to working files and as well as folders.
+
+1)asynchronus methods 
+2)synchronus methods 
+3)streams 
+4)pipes 
+
+1)asynchronus methods 
+=======================
+various file operations 
+=========================
+1)read data from file or open file 
+2)write data into file 
+3)append data into file 
+4)delete file 
+
+1)read data from file or open file 
+readFile()
+
+writeFile()
+appendFile()
+

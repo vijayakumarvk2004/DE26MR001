@@ -1,0 +1,26 @@
+
+nav{
+    overflow: hidden;
+    background-color: darkgreen;
+    /* background-color: #283711; */
+}
+
+nav ul{
+    list-style-type: none;
+    overflow: hidden;
+    float: right;
+    margin-bottom: 0px !important;
+    padding: 15px 10px;
+}
+
+nav ul li{
+    float: left;
+}
+nav ul li a{
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fff;
+}

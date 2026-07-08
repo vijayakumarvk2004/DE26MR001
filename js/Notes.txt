@@ -1,0 +1,27 @@
+ES6 Features:
+    Template string
+
+Function:
+    Diff ways to create the function:
+        1.Function declaration
+        2.Function expression
+        3.Generative function
+        4.Arrow function
+        5.Higher order function
+        6.Callback function
+        7.Constructor function
+        8.Immediately Invoking function
+        9.Anonemousn function
+
+Arrow function:
+    Arrow function is simplified version of function expression.
+
+First class citizen:
+    Function in js are allowed to assign into variable.
+    Hence functions are treated as 1st class citizen.
+
+Higher order function:
+    Functions in js are treated as 1st class citizen that means that are allowed insert into a variable.
+    So because of this behaviour, function are allowed to pass an aruguments to some other function.
+    Or function can be return from some other function.
+    This behaviour is called as higher oreder function.

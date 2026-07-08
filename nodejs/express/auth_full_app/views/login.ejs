@@ -1,0 +1,24 @@
+
+
+<%- include('header', {req}) %>
+
+<div style="margin-top:50px;">
+    <div>
+        <form action="/login" method="post">
+            <div>
+                <label>UserId: </label>
+                <input type="text" name="uid">
+            </div>
+            <div>
+                <label>Password</label>
+                <input type="password" name="pwd">
+            </div>
+            <div>
+                <button>Login</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<%- include('footer') %>

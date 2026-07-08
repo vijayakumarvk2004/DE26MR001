@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System - Milestone 2</title>
+    <link rel="stylesheet" href="employee_name.css">
+</head>
+<body>
+
+    <div class="controls">
+        <span id="view-toggle-btn" onclick="handleToggleView()">〓</span>
+    </div>
+
+    <div id="grid-view"></div>
+
+    <table id="list-view" class="hidden">
+        <thead>
+            <tr>
+                <th>Name</th><th>ID</th><th>Skills</th><th>Project</th><th>HCM</th><th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+    </table>
+
+    <script src="employee_name.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+header{
+    background-color: blue;
+}
+
+header nav{
+    overflow: hidden;
+}
+
+.logo{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    color: #fff;
+    margin-left: 100px;
+    margin-top: 20px;
+    line-height: 120px;
+}
+
+header nav ul{
+    float: right !important;
+    margin-right: 15px;
+}
+
+header nav ul li{
+    float: left;
+    line-height: 100px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    padding: 20px 10px;
+    font-size: 26px;
+    color: #fff;
+}

@@ -1,0 +1,10 @@
+HTML 5 features:
+    Semantic elements
+    Multimedia, native audio video
+    canvas graphics
+    form new input types and attributes
+    geo location
+    location and session storage
+
+Attributes:
+    Additional information to the tag

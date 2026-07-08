@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arithmatic operation</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+<body>
+    <div id="outer">
+        <h1>Arithmatic Operations</h1>
+        <table>
+            <tr><td>First Number</td><td><input id="first" type="number"/></td></tr>
+            <tr><td>Second Number</td><td><input id="second" type="number"/></td></tr>
+            <tr><td>Result</td><td><input id="result" type="number" readonly/></td></tr>
+        </table>
+        <div id="buttons">
+            <button id="add" onclick="add()">+</button>
+            <button id="sub" onclick="sub()">-</button>
+            <button id="multiple" onclick="multiple()">x</button>
+            <button id="divide" onclick="divide()">/</button>
+        </div>
+        <button onclick="clear_()">Clear</button>
+    </div>
+    <script src="task.js"></script>
+</body>
+</html>

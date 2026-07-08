@@ -1,0 +1,17 @@
+Middleware notes
+=================
+
+what is middleware
+
+    - It is the function, which is used as argument in b/w root and req handler function. 
+
+what is the purpose of middleware
+
+    - it is used to perform the pre and post request operations.
+
+Usually middleware has 3 arguments, which are req, res, next.
+    ->req is an JSON object.
+    ->next is a function.
+ 
+Middleware is a function which is participate between req and res as an argument.
+Middleware is function which placed between routes used as an argument.

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Hello World</h3>
+    <form action="http://localhost:5005/upload" method="post" enctype="multipart/form-data">
+        Upload Your Image:<input type="file" name="profile_img"><br/>
+        <button>Upload</button>
+    </form>
+    <%=latestProfile %>
+    <% if (!latestProfile) { %>
+                <img src="http://localhost:5005/uploads/6c09a81ddc93c46b27f84efce1b0062f" alt="" />
+    <% } %>
+    <% if (latestProfile) { 
+        let path = `http://localhost:5005/uploads/${latestProfile}`
+        console.log(path)
+        %>
+                <img src=<%=path %> alt="" />
+    <% } %>            
+    <!-- <img src="http://localhost:5005/uploads/6c09a81ddc93c46b27f84efce1b0062f" alt="" /> -->
+</body>
+</html>

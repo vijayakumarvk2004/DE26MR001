@@ -1,0 +1,15 @@
+
+
+.footer{
+    width: 100%;
+    height: 60px;
+    background-color: darkgreen;
+    text-align: center;
+    line-height: 50px;
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}

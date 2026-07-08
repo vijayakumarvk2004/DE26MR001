@@ -1,0 +1,10 @@
+How to specify css
+    style
+    class
+
+How many way we can develop css
+    inline
+    internal
+    external
+
+Element collapsing:

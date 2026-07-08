@@ -1,0 +1,40 @@
+working with formik
+=================
+what is the purpose of formik
+ 
+1)formik it self take care about manage form state2
+2)Handles form submission 
+3)validate and displays the errors.
+ 
+ 
+npm i formik
+ 
+====================
+1)create form with form element and submit button 
+2)set bootstrap 
+3)formik creation using useFormik()
+4)prepare initialValues property 
+5)map formik state value to input value
+    value={formik.values.empName}
+6)onchange event mapping 
+    onChange = {formik.handleChange}
+7)onsubit at form element level 
+    onSumbit = {formik.handleSubmit}
+8)handling the submit at formik object. 
+    onSubmit: (values)=>{
+        log(values )
+    }
+ 
+9)validations 
+    validate: (emp)=>{
+        let errors = {}
+        if(!emp.empName){
+            errors.empName = "EmpName Required"
+        }
+        return errors;
+    }
+10)display errors 
+    <div>
+        <input></input>
+        {formik.errors.empName? <p>{formik.errors.empName}</p> : ''}
+    </div>

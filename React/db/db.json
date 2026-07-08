@@ -1,0 +1,30 @@
+{
+  "employees": [
+    {
+      "id": "fc7c",
+      "name": "Vijay",
+      "job": "PAT",
+      "salary": "2599989",
+      "mobile": "9988776655",
+      "email": "vijay@gmail.com"
+    },
+    {
+      "id": "9b27",
+      "name": "Vijayakumar",
+      "job": "PAT",
+      "salary": "27000",
+      "mobile": "9988776655",
+      "email": "vijay@gmail.com"
+    }
+  ],
+  "employees2": [
+    {
+      "id": "1",
+      "empName": "Vijayakumar V",
+      "job": "PAT",
+      "salary": "26000",
+      "mobileNo": "9988776655",
+      "emailId": "vijay@gmail.com"
+    }
+  ]
+}
